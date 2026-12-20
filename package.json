@@ -1,0 +1,26 @@
+{
+  "name": "bup-mediconnect-fullstack",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "BUP MediConnect - Unified Fullstack Digital Healthcare Information System",
+  "scripts": {
+    "test": "node scripts/run-tests.js",
+    "test:backend": "node scripts/run-tests.js",
+    "test:frontend": "cd \"BUP_MediConnect Frontend\" && npm test",
+    "dev:frontend": "cd \"BUP_MediConnect Frontend\" && npm run dev",
+    "build:frontend": "cd \"BUP_MediConnect Frontend\" && npm run build",
+    "dev:backend": "cd \"BUP_MediConnect Backend\" && python run.py",
+    "seed": "cd \"BUP_MediConnect Backend\" && python seed.py",
+    "start": "cd \"BUP_MediConnect Backend\" && python run.py"
+  },
+  "keywords": [
+    "bup",
+    "mediconnect",
+    "healthcare",
+    "flask",
+    "react",
+    "postgresql"
+  ],
+  "author": "BUP MediConnect Team",
+  "license": "ISC"
+}

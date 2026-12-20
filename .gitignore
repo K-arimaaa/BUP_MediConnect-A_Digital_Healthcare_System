@@ -1,0 +1,33 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend dependencies
+node_modules/
+
+# Generated assets and database exports
+dist/
+build/
+coverage/
+*.zip
+*.dump
+*.backup
+*_raw.sql
+*_pgadmin.sql
+BUP_MediConnect Backend/bupmediconnect.sql
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
